@@ -174,3 +174,4 @@ While learning, it is always recommended to implement your knowledge practically
 
 - [Google's Teachable Machine](https://teachablemachine.withgoogle.com/): Google's teachable machine is really nice way to learn how to train a machine and how machine learning actually works!
 
+- [BotsTest robot imitation-learning guide](https://botstest.com/roadmaps/research/imitation-learning-data-policy/): A written project for inspecting robot demonstration data, training a bounded task, and planning held-out evaluation.
